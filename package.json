@@ -1,0 +1,41 @@
+{
+  "name": "@toknwrks/regen-compute-client",
+  "version": "0.1.0",
+  "description": "TypeScript client for the Regenerative Compute API — ecological credit retirement for AI applications",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "regen-network",
+    "ecological-credits",
+    "carbon-credits",
+    "regenerative-ai",
+    "climate",
+    "web3"
+  ],
+  "author": "ToknWrks",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ToknWrks/regen-compute-client.git"
+  },
+  "homepage": "https://compute.regen.network/developers"
+}
